@@ -1,0 +1,51 @@
+
+===== CYBER THREAT LOG REPORT =====
+Name: mirage-hyung
+Handle: mirage-hyung
+Start Time: 2026-05-23 11:11:55.190382
+End Time: 2026-05-23 11:13:41.615028
+Duration (minutes): 1.77
+Score: 9/10
+Rating: ADVANCED
+---- Threat Logs ----
+Threat: SMTP Phishing Campaign
+ALERT: Possible brute force attempt detected
+ALERT: Failed login attempt detected from 192.168.1.27 on port
+-------------------
+Threat: Telnet Credential Theft
+WARNING: Multiple authentication failures for service
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: HTTP Web Exploit
+WARNING: Multiple authentication failures for service
+NOTICE: Suspicious traffic pattern detected targeting port 
+-------------------
+Threat: DNS Amplification DDoS
+WARNING: Multiple authentication failures for service
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: POP3 Credential Sniffing
+ALERT: Possible brute force attempt detected
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: FTP Credential Sniffing
+ALERT: Failed login attempt detected from 192.168.1.176 on port
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: SMB Ransomware Attack
+ALERT: Failed login attempt detected from 192.168.1.207 on port
+ALERT: Failed login attempt detected from 192.168.1.125 on port
+-------------------
+Threat: RDP Brute Force Attack
+ALERT: Failed login attempt detected from 192.168.1.121 on port
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: MySQL Data Theft
+WARNING: Multiple authentication failures for service
+ALERT: Failed login attempt detected from 192.168.1.191 on port
+-------------------
+Threat: HTTPS Web Exploit
+ALERT: Failed login attempt detected from 192.168.1.167 on port
+CRITICAL: Ransomware activity suspected via
+-------------------
+===================================
